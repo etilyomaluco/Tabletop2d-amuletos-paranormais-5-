@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Tabletop 2D</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main id="tabletop">
+
+        <canvas id="gameCanvas"></canvas>
+
+        <nav
+            id="toolbar"
+            aria-label="Ferramentas da mesa"
+        >
+
+            <button
+                id="toolMove"
+                type="button"
+                title="Mover câmera"
+                aria-label="Mover câmera"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3v18"></path>
+                    <path d="M3 12h18"></path>
+                    <path d="M12 3 9 6"></path>
+                    <path d="M12 3 15 6"></path>
+                    <path d="M12 21 9 18"></path>
+                    <path d="M12 21 15 18"></path>
+                    <path d="M3 12 6 9"></path>
+                    <path d="M3 12 6 15"></path>
+                    <path d="M21 12 18 9"></path>
+                    <path d="M21 12 18 15"></path>
+                </svg>
+            </button>
+
+            <button
+                id="toolZoom"
+                type="button"
+                title="Zoom"
+                aria-label="Zoom"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                    <path d="M15.5 15.5 21 21"></path>
+                    <path d="M10.5 7.5v6"></path>
+                    <path d="M7.5 10.5h6"></path>
+                </svg>
+            </button>
+
+            <button
+                id="toolMap"
+                type="button"
+                title="Mapas"
+                aria-label="Mapas"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 5 9 3l6 2 6-2v16l-6 2-6-2-6 2Z"></path>
+                    <path d="M9 3v16"></path>
+                    <path d="M15 5v16"></path>
+                    <path d="M5 9h2"></path>
+                    <path d="M17 14h2"></path>
+                </svg>
+            </button>
+
+            <button
+                id="toolToken"
+                type="button"
+                title="Tokens"
+                aria-label="Tokens"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3 19 7v10l-7 4-7-4V7Z"></path>
+                    <circle cx="12" cy="11" r="2.5"></circle>
+                    <path d="M8.5 17c.7-1.8 1.9-2.7 3.5-2.7s2.8.9 3.5 2.7"></path>
+                </svg>
+            </button>
+
+            <button
+                id="toolLight"
+                type="button"
+                title="Iluminação"
+                aria-label="Iluminação"
+            >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 20h8"></path>
+                    <path d="M9.5 17h5"></path>
+                    <path d="M8.5 14.5c-1.1-1-1.8-2.4-1.8-4a5.3 5.3 0 0 1 10.6 0c0 1.6-.7 3-1.8 4"></path>
+                    <path d="M10 14.5h4"></path>
+                    <path d="M12 2v2"></path>
+                    <path d="M4.5 5.5 6 7"></path>
+                    <path d="M19.5 5.5 18 7"></path>
+                </svg>
+            </button>
+
+        </nav>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+:root {
+    --background: #070509;
+    --toolbar: rgba(14, 7, 14, 0.94);
+    --button: #1b1519;
+    --button-hover: #2b1019;
+    --border: rgba(130, 37, 55, 0.7);
+    --accent: #fb3b53;
+    --icon: #b8adb2;
+    --icon-hover: #ffe4e6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    background: var(--background);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#tabletop {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#gameCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: var(--background);
+}
+
+#toolbar {
+    position: absolute;
+    z-index: 10;
+
+    left: 50%;
+    bottom: 20px;
+
+    display: flex;
+    gap: 8px;
+
+    transform: translateX(-50%);
+
+    padding: 10px 12px;
+
+    background: var(--toolbar);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.55),
+        0 0 18px rgba(113, 13, 34, 0.18);
+}
+
+#toolbar::before {
+    position: absolute;
+
+    top: 5px;
+    right: 14px;
+    left: 14px;
+
+    height: 1px;
+
+    content: "";
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(251, 59, 83, 0.9),
+        transparent
+    );
+}
+
+#toolbar button {
+    position: relative;
+
+    display: grid;
+    width: 48px;
+    height: 48px;
+
+    place-items: center;
+
+    border: 1px solid transparent;
+    border-radius: 5px;
+
+    background: var(--button);
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s,
+        border-color 0.15s,
+        transform 0.15s;
+}
+
+#toolbar button::after {
+    position: absolute;
+
+    right: 10px;
+    bottom: 5px;
+    left: 10px;
+
+    height: 1px;
+
+    content: "";
+
+    background: transparent;
+
+    transition: background 0.15s;
+}
+
+#toolbar button svg {
+    width: 24px;
+    height: 24px;
+
+    fill: none;
+
+    stroke: var(--icon);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.6;
+
+    transition:
+        stroke 0.15s,
+        transform 0.15s;
+}
+
+#toolbar button:hover {
+    border-color: rgba(251, 59, 83, 0.55);
+
+    background: var(--button-hover);
+
+    transform: translateY(-2px);
+}
+
+#toolbar button:hover::after {
+    background: var(--accent);
+}
+
+#toolbar button:hover svg {
+    stroke: var(--icon-hover);
+
+    transform: scale(1.08);
+}
+
+#toolbar button:active {
+    transform: translateY(0);
+}
+
+#toolbar button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
